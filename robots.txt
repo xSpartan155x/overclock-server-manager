@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xspartan155x.github.io/overclock-server-manager/sitemap.xml
